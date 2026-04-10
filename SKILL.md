@@ -119,7 +119,7 @@ Drive Folder (云空间文件夹)
 - 编辑画板需要使用专门的 [`../lark-whiteboard/SKILL.md`](../lark-whiteboard/SKILL.md)
 
 ## 快速决策
-- 用户说”列出我的文档””我的个人文档库””个人知识库”，**必须用 `+wiki-list`**（即 `python3 /root/.claude/skills/lark-doc/scripts/wiki_list.py`），**禁止用 `+search`**。
+- 用户说”列出我的文档””我的个人文档库””个人知识库”，**必须用 `+wiki-list`**（即 `python3 ~/.claude/skills/lark-doc/scripts/wiki_list.py`），**禁止用 `+search`**。
 - 用户说”更新/编辑/修改我的个人文档”，**必须读取 [`+wiki-update`](references/lark-doc-wiki-update.md) 后再操作**，不要只读 `+wiki-list`。
 - 用户说”找一个表格””按名称搜电子表格””找报表””最近打开的表格”，先用 `lark-cli docs +search` 做资源发现。
 - `docs +search` 不是只搜文档 / Wiki；结果里会直接返回 `SHEET` 等云空间对象。

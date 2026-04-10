@@ -32,7 +32,7 @@ lark-cli docs +update --doc <obj_token> --markdown "覆盖内容..." --mode over
 **Step 1：列出文档**
 
 ```bash
-python3 /root/.claude/skills/lark-doc/scripts/wiki_list.py
+python3 ~/.claude/skills/lark-doc/scripts/wiki_list.py
 ```
 
 脚本自动发现个人空间并输出带 `obj_token` 的文档列表，由 Agent 呈现给用户选择。

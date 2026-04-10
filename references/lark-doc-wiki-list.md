@@ -12,7 +12,7 @@
 ## 实现方式
 
 ```bash
-python3 /root/.claude/skills/lark-doc/scripts/wiki_list.py [options]
+python3 ~/.claude/skills/lark-doc/scripts/wiki_list.py [options]
 ```
 
 脚本位于 [`scripts/wiki_list.py`](../scripts/wiki_list.py)，直接调用即可，无需内嵌代码。
